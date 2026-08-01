@@ -189,7 +189,7 @@ salen negras, así que el propio juego renderiza a mano y manda el PNG por POST.
 
 ## Cómo se construyó
 
-Está entero acá: **[la conversación completa](docs/conversacion.html)**, extraída de la transcripción de la
+Está entero acá: **[la conversación completa](docs/index.html)**, extraída de la transcripción de la
 sesión. 22 turnos, 162 mensajes, 470 acciones ejecutadas, con las capturas de cada momento. Se descarga y se
 abre sin servidor.
 
